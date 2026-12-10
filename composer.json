@@ -8,7 +8,6 @@
     "capell-app/core": "^0.0.16",
     "capell-app/admin": "^0.0.16",
     "capell-app/frontend": "^0.0.16",
-    "capell-app/installer": "^0.0.16",
     "capell-app/marketplace": "^0.0.16"
   },
   "extra": {
